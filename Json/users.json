@@ -1,0 +1,21 @@
+
+{
+    "employees":[
+{
+    "name":"Sultan",
+    "Age":20,
+    "Gender":"Male"
+}
+,
+{
+    "name":"Haider",
+    "Age":22,
+    "Gender":"Male"
+},
+{
+    "name":"Zaid",
+    "Age":18,
+    "Gender":"Male"
+}
+
+]}

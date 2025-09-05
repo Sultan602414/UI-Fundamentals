@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Practice</title>
+</head>
+<body>
+    <h1>
+        MY Employess
+    </h1>
+    <ul>
+
+    </ul>
+    <script>
+        list="";
+        fetch('users.json')
+        .then(response=>response.json())
+        .then(json=>{
+            json.employees.forEach(employees => {
+                list+=`<li>${employees.name}</li>`
+            });
+            document.querySelector("ul").innerHTML=list
+            console.log(json.employees[1])
+        })
+    </script>
+</body>
+</html>
